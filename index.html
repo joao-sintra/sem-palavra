@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sem Palavra</title>
+  <meta name="description" content="Jogo de festa com palavras secretas, num só telemóvel.">
+  <meta name="theme-color" content="#0e4d41">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sem Palavra">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="screen"></main>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">Como se joga</h2>
+    <dl>
+      <dt>Civis</dt>
+      <dd>Recebem todos a mesma palavra. Ganham quando saem todos os impostores.</dd>
+      <dt>Infiltrados</dt>
+      <dd>Recebem uma palavra parecida, mas ninguém os avisa. Ganham se chegarem ao fim só com um civil em jogo.</dd>
+      <dt>Sem Palavra</dt>
+      <dd>Não recebe nada e tem de fingir. Se for eliminado, ainda pode ganhar: basta acertar na palavra dos civis.</dd>
+    </dl>
+    <p>Em cada ronda, cada jogador dá uma pista curta sobre a sua palavra, sem a dizer. Depois discutem e votam em quem sai.</p>
+    <button class="button" data-close>Percebi</button>
+  </dialog>
+
+  <dialog id="remove" aria-labelledby="remove-title">
+    <h2 id="remove-title">Apagar este perfil?</h2>
+    <p>Os jogos, as vitórias e os pontos desta pessoa perdem-se.</p>
+    <button class="button" id="remove-confirm">Apagar perfil</button>
+    <button class="button button-quiet" data-close>Manter</button>
+  </dialog>
+
+  <dialog id="quit" aria-labelledby="quit-title">
+    <h2 id="quit-title">Sair desta partida?</h2>
+    <p>Os papéis e as palavras desta partida perdem-se. Os pontos ficam guardados.</p>
+    <button class="button" id="quit-confirm">Sair da partida</button>
+    <button class="button button-quiet" data-close>Continuar a jogar</button>
+  </dialog>
+
+  <dialog id="install" aria-labelledby="install-title">
+    <h2 id="install-title">Instalar no iPhone</h2>
+    <ol>
+      <li>Toca em Partilhar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 6.5L12 3l4 3.5M7 10H5v11h14V10h-2"/></svg>. Se não o vires, está no menu com três pontos.</li>
+      <li>Escolhe "Adicionar ao ecrã principal".</li>
+      <li>Toca em Adicionar.</li>
+    </ol>
+    <p>O jogo fica com ícone próprio e funciona sem Internet.</p>
+    <button class="button" data-close>Jogar já aqui</button>
+  </dialog>
+
+  <script src="words.js"></script>
+  <script src="game.js"></script>
+  <script src="app.js"></script>
+  <script src="install.js"></script>
+</body>
+</html>
