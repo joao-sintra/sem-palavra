@@ -105,6 +105,7 @@ button { border: 0; background: none; cursor: pointer; touch-action: manipulatio
 .button:active { transform: scale(0.98); }
 .button:disabled { background: var(--felt-line); color: var(--mist); }
 .flood .button { background: var(--felt-deep); color: var(--card); }
+.flood .button:disabled { opacity: 0.35; }
 
 .button-quiet, .flood .button-quiet { background: none; color: inherit; font-weight: 600; min-height: 48px; }
 
